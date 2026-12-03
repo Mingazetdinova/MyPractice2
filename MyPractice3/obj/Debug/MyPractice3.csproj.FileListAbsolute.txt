@@ -1,0 +1,11 @@
+C:\Users\minga\source\repos\MyPractice3\MyPractice3\bin\Debug\MyPractice3.exe.config
+C:\Users\minga\source\repos\MyPractice3\MyPractice3\bin\Debug\MyPractice3.exe
+C:\Users\minga\source\repos\MyPractice3\MyPractice3\bin\Debug\MyPractice3.pdb
+C:\Users\minga\source\repos\MyPractice3\MyPractice3\obj\Debug\MyPractice3.csproj.AssemblyReference.cache
+C:\Users\minga\source\repos\MyPractice3\MyPractice3\obj\Debug\MyPractice3.Form1.resources
+C:\Users\minga\source\repos\MyPractice3\MyPractice3\obj\Debug\MyPractice3.Form3.resources
+C:\Users\minga\source\repos\MyPractice3\MyPractice3\obj\Debug\MyPractice3.Properties.Resources.resources
+C:\Users\minga\source\repos\MyPractice3\MyPractice3\obj\Debug\MyPractice3.csproj.GenerateResource.cache
+C:\Users\minga\source\repos\MyPractice3\MyPractice3\obj\Debug\MyPractice3.csproj.CoreCompileInputs.cache
+C:\Users\minga\source\repos\MyPractice3\MyPractice3\obj\Debug\MyPractice3.exe
+C:\Users\minga\source\repos\MyPractice3\MyPractice3\obj\Debug\MyPractice3.pdb
