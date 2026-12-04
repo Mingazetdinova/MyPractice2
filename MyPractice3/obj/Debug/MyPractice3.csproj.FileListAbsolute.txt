@@ -9,3 +9,6 @@ C:\Users\minga\source\repos\MyPractice3\MyPractice3\obj\Debug\MyPractice3.csproj
 C:\Users\minga\source\repos\MyPractice3\MyPractice3\obj\Debug\MyPractice3.csproj.CoreCompileInputs.cache
 C:\Users\minga\source\repos\MyPractice3\MyPractice3\obj\Debug\MyPractice3.exe
 C:\Users\minga\source\repos\MyPractice3\MyPractice3\obj\Debug\MyPractice3.pdb
+C:\Users\minga\source\repos\MyPractice3\MyPractice3\bin\Debug\MyPractice.mdf
+C:\Users\minga\source\repos\MyPractice3\MyPractice3\bin\Debug\MyPractice_log.ldf
+C:\Users\minga\source\repos\MyPractice3\MyPractice3\obj\Debug\MyPractice3.Form2.resources
