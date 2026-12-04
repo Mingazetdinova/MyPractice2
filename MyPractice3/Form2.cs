@@ -66,5 +66,15 @@ namespace MyPractice3
         {
             Application.OpenForms["Form1"].Show(); this.Close();
         }
+
+        private void comboBox1_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

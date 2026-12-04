@@ -3,28 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\minga\\source\\repos\\MyPractice3\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{197B2BB9-A732-448B-9E22-978E8EB7986E}|MyPractice3\\MyPractice3.csproj|C:\\Users\\minga\\source\\repos\\MyPractice3\\mypractice3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{197B2BB9-A732-448B-9E22-978E8EB7986E}|MyPractice3\\MyPractice3.csproj|solutionrelative:mypractice3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{197B2BB9-A732-448B-9E22-978E8EB7986E}|MyPractice3\\MyPractice3.csproj|C:\\Users\\minga\\source\\repos\\MyPractice3\\mypractice3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{197B2BB9-A732-448B-9E22-978E8EB7986E}|MyPractice3\\MyPractice3.csproj|solutionrelative:mypractice3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{197B2BB9-A732-448B-9E22-978E8EB7986E}|MyPractice3\\MyPractice3.csproj|C:\\Users\\minga\\source\\repos\\MyPractice3\\mypractice3\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{197B2BB9-A732-448B-9E22-978E8EB7986E}|MyPractice3\\MyPractice3.csproj|solutionrelative:mypractice3\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{197B2BB9-A732-448B-9E22-978E8EB7986E}|MyPractice3\\MyPractice3.csproj|C:\\Users\\minga\\source\\repos\\MyPractice3\\mypractice3\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{197B2BB9-A732-448B-9E22-978E8EB7986E}|MyPractice3\\MyPractice3.csproj|solutionrelative:mypractice3\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{197B2BB9-A732-448B-9E22-978E8EB7986E}|MyPractice3\\MyPractice3.csproj|C:\\Users\\minga\\source\\repos\\MyPractice3\\mypractice3\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{197B2BB9-A732-448B-9E22-978E8EB7986E}|MyPractice3\\MyPractice3.csproj|solutionrelative:mypractice3\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{197B2BB9-A732-448B-9E22-978E8EB7986E}|MyPractice3\\MyPractice3.csproj|C:\\Users\\minga\\source\\repos\\MyPractice3\\mypractice3\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{197B2BB9-A732-448B-9E22-978E8EB7986E}|MyPractice3\\MyPractice3.csproj|solutionrelative:mypractice3\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{197B2BB9-A732-448B-9E22-978E8EB7986E}|MyPractice3\\MyPractice3.csproj|C:\\Users\\minga\\source\\repos\\MyPractice3\\mypractice3\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{197B2BB9-A732-448B-9E22-978E8EB7986E}|MyPractice3\\MyPractice3.csproj|solutionrelative:mypractice3\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{197B2BB9-A732-448B-9E22-978E8EB7986E}|MyPractice3\\MyPractice3.csproj|C:\\Users\\minga\\source\\repos\\MyPractice3\\mypractice3\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{197B2BB9-A732-448B-9E22-978E8EB7986E}|MyPractice3\\MyPractice3.csproj|solutionrelative:mypractice3\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{197B2BB9-A732-448B-9E22-978E8EB7986E}|MyPractice3\\MyPractice3.csproj|C:\\Users\\minga\\source\\repos\\MyPractice3\\mypractice3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{197B2BB9-A732-448B-9E22-978E8EB7986E}|MyPractice3\\MyPractice3.csproj|solutionrelative:mypractice3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,7 +30,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -46,13 +42,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
               "Title": "Form2.cs",
               "DocumentMoniker": "C:\\Users\\minga\\source\\repos\\MyPractice3\\MyPractice3\\Form2.cs",
               "RelativeDocumentMoniker": "MyPractice3\\Form2.cs",
               "ToolTip": "C:\\Users\\minga\\source\\repos\\MyPractice3\\MyPractice3\\Form2.cs",
               "RelativeToolTip": "MyPractice3\\Form2.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAlAAAAAAAAAA==",
+              "ViewState": "AgIAAEEAAAAAAAAAAAD4v0wAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-04T09:45:09.965Z",
               "EditorCaption": "",
@@ -60,13 +56,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 0,
               "Title": "Form3.cs",
               "DocumentMoniker": "C:\\Users\\minga\\source\\repos\\MyPractice3\\MyPractice3\\Form3.cs",
               "RelativeDocumentMoniker": "MyPractice3\\Form3.cs",
               "ToolTip": "C:\\Users\\minga\\source\\repos\\MyPractice3\\MyPractice3\\Form3.cs",
               "RelativeToolTip": "MyPractice3\\Form3.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAxwBcAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAADwAAAAAAAAAAAAYwBcAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-03T20:40:16.181Z",
               "EditorCaption": "",
@@ -74,7 +70,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "Form3.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "DocumentMoniker": "C:\\Users\\minga\\source\\repos\\MyPractice3\\MyPractice3\\Form3.cs",
               "RelativeDocumentMoniker": "MyPractice3\\Form3.cs",
@@ -100,26 +96,12 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Form1.cs",
-              "DocumentMoniker": "C:\\Users\\minga\\source\\repos\\MyPractice3\\MyPractice3\\Form1.cs",
-              "RelativeDocumentMoniker": "MyPractice3\\Form1.cs",
-              "ToolTip": "C:\\Users\\minga\\source\\repos\\MyPractice3\\MyPractice3\\Form1.cs*",
-              "RelativeToolTip": "MyPractice3\\Form1.cs*",
-              "ViewState": "AgIAABsAAAAAAAAAAAAYwAYAAAASAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T20:09:04.19Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
               "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "DocumentMoniker": "C:\\Users\\minga\\source\\repos\\MyPractice3\\MyPractice3\\Form1.cs",
               "RelativeDocumentMoniker": "MyPractice3\\Form1.cs",
-              "ToolTip": "C:\\Users\\minga\\source\\repos\\MyPractice3\\MyPractice3\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
-              "RelativeToolTip": "MyPractice3\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
+              "ToolTip": "C:\\Users\\minga\\source\\repos\\MyPractice3\\MyPractice3\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "MyPractice3\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-03T20:04:14.756Z",
               "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
