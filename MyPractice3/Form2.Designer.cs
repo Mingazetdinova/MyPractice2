@@ -53,31 +53,37 @@
             this.comboBoxRating = new System.Windows.Forms.ComboBox();
             this.label3 = new System.Windows.Forms.Label();
             this.comboBoxCategory = new System.Windows.Forms.ComboBox();
-            this.categoryBindingSource = new System.Windows.Forms.BindingSource(this.components);
+            this.categoryBindingSource1 = new System.Windows.Forms.BindingSource(this.components);
+            this.myPracticeDataSetBindingSource = new System.Windows.Forms.BindingSource(this.components);
             this.label2 = new System.Windows.Forms.Label();
             this.reviewsDataGridView = new System.Windows.Forms.DataGridView();
             this.dataGridViewTextBoxColumn1 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.dataGridViewTextBoxColumn2 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.dataGridViewTextBoxColumn3 = new System.Windows.Forms.DataGridViewComboBoxColumn();
+            this.categoryBindingSource2 = new System.Windows.Forms.BindingSource(this.components);
             this.dataGridViewTextBoxColumn4 = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.AuthorThink = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.tabPage2 = new System.Windows.Forms.TabPage();
             this.dataGridViewCritical = new System.Windows.Forms.DataGridView();
             this.labelCategory = new System.Windows.Forms.Label();
             this.labelAllRating = new System.Windows.Forms.Label();
+            this.categoryBindingSource = new System.Windows.Forms.BindingSource(this.components);
             this.reviewsTableAdapter = new MyPractice3.MyPracticeDataSetTableAdapters.ReviewsTableAdapter();
             this.tableAdapterManager = new MyPractice3.MyPracticeDataSetTableAdapters.TableAdapterManager();
             this.categoryTableAdapter = new MyPractice3.MyPracticeDataSetTableAdapters.CategoryTableAdapter();
-            this.AuthorThink = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.tabControl1.SuspendLayout();
             this.tabPage1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.reviewsBindingNavigator)).BeginInit();
             this.reviewsBindingNavigator.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.reviewsBindingSource)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.myPracticeDataSet)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.categoryBindingSource)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.categoryBindingSource1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.myPracticeDataSetBindingSource)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.reviewsDataGridView)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.categoryBindingSource2)).BeginInit();
             this.tabPage2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridViewCritical)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.categoryBindingSource)).BeginInit();
             this.SuspendLayout();
             // 
             // buttonBack
@@ -305,7 +311,7 @@
             // 
             // comboBoxCategory
             // 
-            this.comboBoxCategory.DataSource = this.categoryBindingSource;
+            this.comboBoxCategory.DataSource = this.categoryBindingSource1;
             this.comboBoxCategory.DisplayMember = "Category";
             this.comboBoxCategory.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.comboBoxCategory.FormattingEnabled = true;
@@ -316,10 +322,15 @@
             this.comboBoxCategory.ValueMember = "Id";
             this.comboBoxCategory.SelectedIndexChanged += new System.EventHandler(this.comboBox1_SelectedIndexChanged);
             // 
-            // categoryBindingSource
+            // categoryBindingSource1
             // 
-            this.categoryBindingSource.DataMember = "Category";
-            this.categoryBindingSource.DataSource = this.myPracticeDataSet;
+            this.categoryBindingSource1.DataMember = "Category";
+            this.categoryBindingSource1.DataSource = this.myPracticeDataSetBindingSource;
+            // 
+            // myPracticeDataSetBindingSource
+            // 
+            this.myPracticeDataSetBindingSource.DataSource = this.myPracticeDataSet;
+            this.myPracticeDataSetBindingSource.Position = 0;
             // 
             // label2
             // 
@@ -371,12 +382,20 @@
             // dataGridViewTextBoxColumn3
             // 
             this.dataGridViewTextBoxColumn3.DataPropertyName = "CategoryId";
+            this.dataGridViewTextBoxColumn3.DataSource = this.categoryBindingSource2;
+            this.dataGridViewTextBoxColumn3.DisplayMember = "Category";
             this.dataGridViewTextBoxColumn3.FillWeight = 70F;
             this.dataGridViewTextBoxColumn3.HeaderText = "Категория";
             this.dataGridViewTextBoxColumn3.MinimumWidth = 6;
             this.dataGridViewTextBoxColumn3.Name = "dataGridViewTextBoxColumn3";
             this.dataGridViewTextBoxColumn3.Resizable = System.Windows.Forms.DataGridViewTriState.True;
             this.dataGridViewTextBoxColumn3.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.Automatic;
+            this.dataGridViewTextBoxColumn3.ValueMember = "Id";
+            // 
+            // categoryBindingSource2
+            // 
+            this.categoryBindingSource2.DataMember = "Category";
+            this.categoryBindingSource2.DataSource = this.myPracticeDataSet;
             // 
             // dataGridViewTextBoxColumn4
             // 
@@ -385,6 +404,13 @@
             this.dataGridViewTextBoxColumn4.HeaderText = "Оценка";
             this.dataGridViewTextBoxColumn4.MinimumWidth = 6;
             this.dataGridViewTextBoxColumn4.Name = "dataGridViewTextBoxColumn4";
+            // 
+            // AuthorThink
+            // 
+            this.AuthorThink.DataPropertyName = "Text";
+            this.AuthorThink.HeaderText = "Текст отзыва";
+            this.AuthorThink.MinimumWidth = 6;
+            this.AuthorThink.Name = "AuthorThink";
             // 
             // tabPage2
             // 
@@ -409,6 +435,7 @@
             this.dataGridViewCritical.RowTemplate.Height = 24;
             this.dataGridViewCritical.Size = new System.Drawing.Size(931, 247);
             this.dataGridViewCritical.TabIndex = 2;
+            this.dataGridViewCritical.CellFormatting += new System.Windows.Forms.DataGridViewCellFormattingEventHandler(this.dataGridViewCritical_CellFormatting);
             // 
             // labelCategory
             // 
@@ -430,6 +457,11 @@
             this.labelAllRating.TabIndex = 0;
             this.labelAllRating.Text = "label4";
             // 
+            // categoryBindingSource
+            // 
+            this.categoryBindingSource.DataMember = "Category";
+            this.categoryBindingSource.DataSource = this.myPracticeDataSet;
+            // 
             // reviewsTableAdapter
             // 
             this.reviewsTableAdapter.ClearBeforeFill = true;
@@ -444,13 +476,6 @@
             // categoryTableAdapter
             // 
             this.categoryTableAdapter.ClearBeforeFill = true;
-            // 
-            // AuthorThink
-            // 
-            this.AuthorThink.DataPropertyName = "Text";
-            this.AuthorThink.HeaderText = "Текст отзыва";
-            this.AuthorThink.MinimumWidth = 6;
-            this.AuthorThink.Name = "AuthorThink";
             // 
             // Form2
             // 
@@ -470,11 +495,14 @@
             this.reviewsBindingNavigator.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.reviewsBindingSource)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.myPracticeDataSet)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.categoryBindingSource)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.categoryBindingSource1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.myPracticeDataSetBindingSource)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.reviewsDataGridView)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.categoryBindingSource2)).EndInit();
             this.tabPage2.ResumeLayout(false);
             this.tabPage2.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridViewCritical)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.categoryBindingSource)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -515,11 +543,14 @@
         private System.Windows.Forms.Label labelCategory;
         private System.Windows.Forms.Label labelAllRating;
         private System.Windows.Forms.DataGridView dataGridViewCritical;
+        private System.Windows.Forms.DataGridViewTextBoxColumn dataGridViewTextBoxColumn5;
+        private System.Windows.Forms.BindingSource categoryBindingSource1;
+        private System.Windows.Forms.BindingSource myPracticeDataSetBindingSource;
         private System.Windows.Forms.DataGridViewTextBoxColumn dataGridViewTextBoxColumn1;
         private System.Windows.Forms.DataGridViewTextBoxColumn dataGridViewTextBoxColumn2;
         private System.Windows.Forms.DataGridViewComboBoxColumn dataGridViewTextBoxColumn3;
+        private System.Windows.Forms.BindingSource categoryBindingSource2;
         private System.Windows.Forms.DataGridViewTextBoxColumn dataGridViewTextBoxColumn4;
-        private System.Windows.Forms.DataGridViewTextBoxColumn dataGridViewTextBoxColumn5;
         private System.Windows.Forms.DataGridViewTextBoxColumn AuthorThink;
     }
 }

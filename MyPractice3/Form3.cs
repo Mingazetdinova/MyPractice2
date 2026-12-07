@@ -1,6 +1,8 @@
-﻿using System;
+﻿using MyPractice3.MyPracticeDataSetTableAdapters;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
+using System.Configuration;
 using System.Data;
 using System.Data.SqlClient;
 using System.Drawing;
@@ -8,7 +10,6 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using System.Configuration;
 
 namespace MyPractice3
 {
@@ -26,7 +27,7 @@ namespace MyPractice3
 
         private void buttonSubmit_Click(object sender, EventArgs e)
         {
-            // 1. Проверяем, что поля заполнены
+            // 1. Проверка на заполненность полей
             if (string.IsNullOrWhiteSpace(textBoxName.Text) ||
                 string.IsNullOrWhiteSpace(textBoxText.Text))
             {
@@ -34,54 +35,45 @@ namespace MyPractice3
                 return;
             }
 
-            // 2. Проверяем, что оценка — это число от 1 до 5
-            int rating;
-            if (!int.TryParse(textBoxRating.Text, out rating) || rating < 1 || rating > 5)
+            // 2. Проверка оценки
+            if (!int.TryParse(textBoxRating.Text, out int rating) || rating < 1 || rating > 5)
             {
                 MessageBox.Show("Оценка должна быть числом от 1 до 5!", "Ошибка", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
 
-            // 3. Получаем Id категории (в вашей базе CategoryId, а в ComboBox — текст)
-            // Нам нужно найти Id в таблице Category по выбранному тексту
-            int categoryId = GetCategoryId(comboBoxCategory.SelectedItem.ToString());
-
+            // 3. Получаем Id категории
+            int categoryId = GetCategoryId(comboBoxCategory.Text);
             if (categoryId == -1)
             {
-                MessageBox.Show("Не удалось определить категорию.", "Ошибка");
+                MessageBox.Show("Выберите категорию из списка!", "Ошибка");
                 return;
             }
 
-            // 4. Подключение к базе и запись
-            string connectionString = ConfigurationManager.ConnectionStrings["MyPractice3.Properties.Settings.MyPracticeConnectionString"].ConnectionString;
-            string query = "INSERT INTO Reviews (Author, Date, CategoryId, Rating, Text) VALUES (@Author, @Date, @CategoryId, @Rating, @Text)";
-
-            using (SqlConnection connection = new SqlConnection(connectionString))
+            try
             {
-                using (SqlCommand command = new SqlCommand(query, connection))
-                {
-                    command.Parameters.AddWithValue("@Author", textBoxName.Text);
-                    command.Parameters.AddWithValue("@Date", dateTimePicker1.Value.Date);
-                    command.Parameters.AddWithValue("@CategoryId", categoryId);
-                    command.Parameters.AddWithValue("@Rating", rating);
-                    command.Parameters.AddWithValue("@Text", textBoxText.Text);
+                // 4. Создаем новую строку в DataSet (без SQL-запросов)
+                var newRow = myPracticeDataSet.Reviews.NewReviewsRow();
+                newRow.Author = textBoxName.Text;
+                newRow.Date = dateTimePicker1.Value.Date;
+                newRow.CategoryId = categoryId;
+                newRow.Rating = rating;
+                newRow.Text = textBoxText.Text;
 
-                    try
-                    {
-                        connection.Open();
-                        command.ExecuteNonQuery();
-                        MessageBox.Show("Отзыв успешно добавлен!");
+                // 5. Добавляем строку и сохраняем в базу
+                myPracticeDataSet.Reviews.Rows.Add(newRow);
+                reviewsTableAdapter.Update(myPracticeDataSet.Reviews);
 
-                        // Очищаем поля после отправки
-                        textBoxName.Clear();
-                        textBoxText.Clear();
-                        textBoxRating.Clear();
-                    }
-                    catch (Exception ex)
-                    {
-                        MessageBox.Show("Ошибка при сохранении: " + ex.Message);
-                    }
-                }
+                MessageBox.Show("Отзыв успешно добавлен!");
+
+                // 6. Очистка полей
+                textBoxName.Clear();
+                textBoxText.Clear();
+                textBoxRating.Clear();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Ошибка при сохранении: " + ex.Message);
             }
         }
 
@@ -101,6 +93,21 @@ namespace MyPractice3
                     return result != null ? Convert.ToInt32(result) : -1;
                 }
             }
+        }
+
+        private void reviewsBindingNavigatorSaveItem_Click(object sender, EventArgs e)
+        {
+            this.Validate();
+            this.reviewsBindingSource.EndEdit();
+            this.tableAdapterManager.UpdateAll(this.myPracticeDataSet);
+
+        }
+
+        private void Form3_Load(object sender, EventArgs e)
+        {
+            // TODO: данная строка кода позволяет загрузить данные в таблицу "myPracticeDataSet.Reviews". При необходимости она может быть перемещена или удалена.
+            this.reviewsTableAdapter.Fill(this.myPracticeDataSet.Reviews);
+
         }
     }
 }
